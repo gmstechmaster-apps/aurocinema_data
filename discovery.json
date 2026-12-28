@@ -1,0 +1,841 @@
+{
+ "meta": {
+  "generatedAt": "2026-06-29T14:21:37.667Z",
+  "region": "IN",
+  "refreshAfterSeconds": 3600
+ },
+ "tabs": [
+  {
+   "id": "now-streaming",
+   "movies": [
+    {
+     "id": "driver-s-ed",
+     "title": "Driver's Ed",
+     "tagline": "",
+     "overview": "A group of teens hit the road in a stolen driver's ed car, racing against time to help a lovesick high school senior track down his college-freshman girlfriend and win her back.",
+     "releaseDate": "2026-06-26",
+     "runtimeMinutes": 102,
+     "backdropUrl": "https://images.justwatch.com/backdrop/345621993/s1920/drivers-ed.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/344539670/s592/drivers-ed.jpg",
+     "imdbRating": null,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Comedy",
+     "ott": [
+      {
+       "id": "amazon-prime-video",
+       "name": "Amazon Prime Video",
+       "deepLink": "intent://com.amazon.tv.launcher/detail?provider=aiv&providerId=amzn1.dv.gti.67a86c71-ee4a-4002-ba2f-a41ec057b105#Intent;package=com.amazon.tv.launcher;scheme=amzn;end ",
+       "webUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67a86c71-ee4a-4002-ba2f-a41ec057b105"
+      }
+     ],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [
+      "French",
+      "German",
+      "Hindi",
+      "Italian",
+      "Polish",
+      "Portuguese",
+      "Spanish",
+      "Turkish"
+     ],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "the-yeti",
+     "title": "The Yeti",
+     "tagline": "",
+     "overview": "When an oil tycoon and a famous adventurer vanish into the harsh winter of remote northern Alaska, a hand-picked rescue team endeavors to bring them home. What they don’t know is that they are trespassing on The Yeti’s territory, and the elements are the least of their worries.",
+     "releaseDate": "2026-06-25",
+     "runtimeMinutes": 93,
+     "backdropUrl": "https://images.justwatch.com/backdrop/341914570/s1920/the-yeti.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/344271666/s592/the-yeti.jpg",
+     "imdbRating": 3.6,
+     "recommendation": "SKIP",
+     "genre": "Horror, Thriller",
+     "ott": [
+      {
+       "id": "lionsgate-play",
+       "name": "Lionsgate Play",
+       "deepLink": "intent://app/detail/the-yeti/784947240375#Intent;launchFlags=0x00800000;scheme=lionsgatetvapp;end",
+       "webUrl": "https://lionsgateplay.com/en/movies/the-yeti/784947240375"
+      },
+      {
+       "id": "lionsgate-play-apple-tv-channel",
+       "name": "Lionsgate Play Apple TV Channel",
+       "deepLink": null,
+       "webUrl": "https://tv.apple.com/in"
+      },
+      {
+       "id": "lionsgate-play-amazon-channel",
+       "name": "Lionsgate Play Amazon Channel",
+       "deepLink": "intent://com.amazon.tv.launcher/detail?provider=aiv&providerId=amzn1.dv.gti.d4aee864-0a1c-4ddf-8d12-dc73e9cc2a36#Intent;package=com.amazon.tv.launcher;scheme=amzn;end ",
+       "webUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d4aee864-0a1c-4ddf-8d12-dc73e9cc2a36"
+      }
+     ],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [
+      "Hindi",
+      "Tamil",
+      "Telugu"
+     ],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "the-sheep-detectives",
+     "title": "The Sheep Detectives",
+     "tagline": "",
+     "overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
+     "releaseDate": "2026-06-24",
+     "runtimeMinutes": 109,
+     "backdropUrl": "https://images.justwatch.com/backdrop/341820408/s1920/the-sheep-detectives.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/346646518/s592/the-sheep-detectives.jpg",
+     "imdbRating": 7.6,
+     "recommendation": "GOOD_WATCH",
+     "genre": "Comedy, Action",
+     "ott": [
+      {
+       "id": "amazon-prime-video",
+       "name": "Amazon Prime Video",
+       "deepLink": "intent://com.amazon.tv.launcher/detail?provider=aiv&providerId=amzn1.dv.gti.c78b3cef-7f5d-4cc9-907c-455e713d1649#Intent;package=com.amazon.tv.launcher;scheme=amzn;end ",
+       "webUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c78b3cef-7f5d-4cc9-907c-455e713d1649"
+      }
+     ],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [
+      "Arabic",
+      "Bulgarian",
+      "CA",
+      "Croatian",
+      "Czech",
+      "Danish",
+      "Dutch",
+      "ET",
+      "Finnish",
+      "French",
+      "German",
+      "Greek",
+      "Hebrew",
+      "Hindi",
+      "Hungarian",
+      "IS",
+      "Italian",
+      "Japanese",
+      "KA",
+      "Kannada",
+      "LT",
+      "LV",
+      "Malayalam",
+      "NB",
+      "Polish",
+      "Portuguese",
+      "Romanian",
+      "Russian",
+      "SL",
+      "Serbian",
+      "Slovak",
+      "Spanish",
+      "Swedish",
+      "Tamil",
+      "Telugu",
+      "Thai",
+      "Turkish",
+      "Ukrainian",
+      "Vietnamese"
+     ],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "the-drama",
+     "title": "The Drama",
+     "tagline": "",
+     "overview": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+     "releaseDate": "2026-06-24",
+     "runtimeMinutes": 105,
+     "backdropUrl": "https://images.justwatch.com/backdrop/344049530/s1920/the-drama.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/344155772/s592/the-drama.jpg",
+     "imdbRating": 7.2,
+     "recommendation": "GOOD_WATCH",
+     "genre": "Romance, Crime",
+     "ott": [
+      {
+       "id": "amazon-prime-video",
+       "name": "Amazon Prime Video",
+       "deepLink": "intent://com.amazon.tv.launcher/detail?provider=aiv&providerId=amzn1.dv.gti.1deb0859-6a68-4e5d-97bd-0e942e950787#Intent;package=com.amazon.tv.launcher;scheme=amzn;end ",
+       "webUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1deb0859-6a68-4e5d-97bd-0e942e950787"
+      }
+     ],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "papam-prathap",
+     "title": "Papam Prathap",
+     "tagline": "",
+     "overview": "A rural comedy drama about a soft spoken man whose life turned upside down after he married his childhood love.",
+     "releaseDate": "2026-06-23",
+     "runtimeMinutes": 148,
+     "backdropUrl": "https://images.justwatch.com/backdrop/344874421/s1920/papam-prathap.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/345985362/s592/papam-prathap.jpg",
+     "imdbRating": null,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Comedy",
+     "ott": [
+      {
+       "id": "amazon-prime-video",
+       "name": "Amazon Prime Video",
+       "deepLink": "intent://com.amazon.tv.launcher/detail?provider=aiv&providerId=amzn1.dv.gti.bb5665de-89d8-4109-a341-41467447b57a#Intent;package=com.amazon.tv.launcher;scheme=amzn;end ",
+       "webUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bb5665de-89d8-4109-a341-41467447b57a"
+      }
+     ],
+     "audioLanguages": [
+      "Telugu"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "ugly-story",
+     "title": "Ugly story",
+     "tagline": "",
+     "overview": "Follows a man who becomes obsessively attached to a girl in love with someone else, descending into a dark psychological state as he struggles with rejection, leading to dangerous consequences.",
+     "releaseDate": "2026-06-22",
+     "runtimeMinutes": 123,
+     "backdropUrl": "https://images.justwatch.com/backdrop/344613210/s1920/ugly-story.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/346169130/s592/ugly-story.jpg",
+     "imdbRating": null,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Drama, Thriller",
+     "ott": [
+      {
+       "id": "amazon-prime-video",
+       "name": "Amazon Prime Video",
+       "deepLink": "intent://com.amazon.tv.launcher/detail?provider=aiv&providerId=amzn1.dv.gti.912268cb-2205-4ad4-85bd-1d9803514acd#Intent;package=com.amazon.tv.launcher;scheme=amzn;end ",
+       "webUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.912268cb-2205-4ad4-85bd-1d9803514acd"
+      },
+      {
+       "id": "jiohotstar",
+       "name": "JioHotstar",
+       "deepLink": "intent://content/1271648902#Intent;launchFlags=0x00800000;scheme=hotstar;end",
+       "webUrl": "https://www.hotstar.com/in/1271648902"
+      }
+     ],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [
+      "Hindi",
+      "Kannada",
+      "Malayalam",
+      "Tamil",
+      "Telugu"
+     ],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "suyodhana",
+     "title": "Suyodhana",
+     "tagline": "",
+     "overview": "A young Foley artist has grown up hearing a mysterious voice called Suyodhana and often visualises a figure resembling Duryodhana. Raised by his mother and supported by his childhood friend and partner, his life takes a turn when he is accused of his father’s murder, leading to an investigation that uncovers deeper layers of his past.",
+     "releaseDate": "2026-06-22",
+     "runtimeMinutes": 130,
+     "backdropUrl": "https://images.justwatch.com/backdrop/344567853/s1920/suyodhana.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/344458757/s592/suyodhana.jpg",
+     "imdbRating": null,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Family, Thriller",
+     "ott": [
+      {
+       "id": "amazon-prime-video",
+       "name": "Amazon Prime Video",
+       "deepLink": "intent://com.amazon.tv.launcher/detail?provider=aiv&providerId=amzn1.dv.gti.e51f5c01-1473-4a73-aeaa-50acf9c178ed#Intent;package=com.amazon.tv.launcher;scheme=amzn;end ",
+       "webUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e51f5c01-1473-4a73-aeaa-50acf9c178ed"
+      }
+     ],
+     "audioLanguages": [
+      "Telugu"
+     ],
+     "dubLanguages": [
+      "Hindi",
+      "Kannada",
+      "Tamil"
+     ],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "wardriver",
+     "title": "Wardriver",
+     "tagline": "",
+     "overview": "He’s a Wardriver: a hacker who steals from banks, not people—until he’s noticed. Now the money turns violent, and the woman caught in it could save him or kill them both.",
+     "releaseDate": "2026-06-19",
+     "runtimeMinutes": 93,
+     "backdropUrl": "https://images.justwatch.com/backdrop/345619438/s1920/wardriver.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/343813038/s592/wardriver.jpg",
+     "imdbRating": 5.5,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Thriller",
+     "ott": [
+      {
+       "id": "jiohotstar",
+       "name": "JioHotstar",
+       "deepLink": "intent://content/1271657567#Intent;launchFlags=0x00800000;scheme=hotstar;end",
+       "webUrl": "https://www.hotstar.com/in/1271657567"
+      },
+      {
+       "id": "amazon-prime-video",
+       "name": "Amazon Prime Video",
+       "deepLink": "intent://com.amazon.tv.launcher/detail?provider=aiv&providerId=amzn1.dv.gti.a88d18e5-1876-4cfc-b1db-52bc6f11189d#Intent;package=com.amazon.tv.launcher;scheme=amzn;end ",
+       "webUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a88d18e5-1876-4cfc-b1db-52bc6f11189d"
+      }
+     ],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [
+      "Hindi"
+     ],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    }
+   ]
+  },
+  {
+   "id": "upcoming",
+   "movies": [
+    {
+     "id": "governor-the-silent-saviour",
+     "title": "Governor: The Silent Saviour",
+     "tagline": "",
+     "overview": "Set against Indias 1990 economic crisis, Governor follows Raman, a reluctant bureaucrat unexpectedly appointed as the Governor of the RBI when the nation stands on the brink of bankruptcy. As inflation rises, fuel runs low, and panic spreads, Raman must navigate political pressure and a collapsing system to prevent the country from falling apart.",
+     "releaseDate": "2026-06-12",
+     "runtimeMinutes": 122,
+     "backdropUrl": "https://images.justwatch.com/backdrop/346353797/s1920/governor.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/344853974/s592/governor.jpg",
+     "imdbRating": null,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Drama, Thriller",
+     "ott": [],
+     "audioLanguages": [
+      "Hindi"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "bharat-bhhagya-viddhaata",
+     "title": "Bharat Bhhagya Viddhaata",
+     "tagline": "",
+     "overview": "Inside Cama Hospital, one of the sites targeted during the 2008 Mumbai terror attacks, nurses, ward boys, cleaners, lift operators, security personnel, and administrative workers keep 400 people alive while armed assailants struck the city around them.",
+     "releaseDate": "2026-06-12",
+     "runtimeMinutes": 127,
+     "backdropUrl": "https://images.justwatch.com/backdrop/346340475/s1920/bharat-bhhagya-viddhaata.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/346340474/s592/bharat-bhhagya-viddhaata.jpg",
+     "imdbRating": null,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Thriller, Drama",
+     "ott": [],
+     "audioLanguages": [
+      "Hindi"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "oye-bhole-oye-2",
+     "title": "Oye Bhole Oye 2",
+     "tagline": "",
+     "overview": "A simple village boy refuses to sell his land when a powerful company offers big money, even as his own family gives in. As he stands alone, his fight turns from a personal struggle into a larger battle to protect his roots and expose the truth behind the project.",
+     "releaseDate": "2026-06-12",
+     "runtimeMinutes": 142,
+     "backdropUrl": "https://images.justwatch.com/backdrop/346304410/s1920/oye-bhole-oye-2.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/344852907/s592/oye-bhole-oye-2.jpg",
+     "imdbRating": 9.5,
+     "recommendation": "MUST_WATCH",
+     "genre": "Comedy, Drama",
+     "ott": [],
+     "audioLanguages": [
+      "Punjabi"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "the-furious",
+     "title": "The Furious",
+     "tagline": "",
+     "overview": "After Wang Wei's daughter is kidnapped by a criminal network and he receives no help from the corrupt police, Wei sets out to find her himself. His only ally is Navin, a relentless journalist whose wife has mysteriously disappeared. Fueled by a furious vengeance, the unlikely duo ruthlessly battle the kidnappers in this explosive martial arts showdown.",
+     "releaseDate": "2026-06-10",
+     "runtimeMinutes": 113,
+     "backdropUrl": "https://images.justwatch.com/backdrop/346349153/s1920/the-furious.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/343696285/s592/the-furious.jpg",
+     "imdbRating": 7.9,
+     "recommendation": "GOOD_WATCH",
+     "genre": "Action, Crime",
+     "ott": [],
+     "audioLanguages": [
+      "Chinese"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": "~4th week of Jul 2026",
+     "expectedPlatform": null
+    },
+    {
+     "id": "main-vaapas-aaunga",
+     "title": "Main Vaapas Aaunga",
+     "tagline": "",
+     "overview": "An elderly man remains haunted by a childhood romance and memories of love lost during the 1947 Partition of India. As he shares his story with his grandson, the past unfolds through memories of migration, longing, and a love that endures across generations.",
+     "releaseDate": "2026-06-10",
+     "runtimeMinutes": 166,
+     "backdropUrl": "https://images.justwatch.com/backdrop/346333572/s1920/main-vaapas-aaunga.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/346670343/s592/main-vaapas-aaunga.jpg",
+     "imdbRating": 8.4,
+     "recommendation": "MUST_WATCH",
+     "genre": "Drama, Romance",
+     "ott": [],
+     "audioLanguages": [
+      "Hindi"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": "~4th week of Jul 2026",
+     "expectedPlatform": null
+    },
+    {
+     "id": "disclosure-day",
+     "title": "Disclosure Day",
+     "tagline": "",
+     "overview": "If you found out we weren’t alone in the universe, would that frighten you?",
+     "releaseDate": "2026-06-10",
+     "runtimeMinutes": 145,
+     "backdropUrl": "https://images.justwatch.com/backdrop/340235595/s1920/disclosure-day.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/340235589/s592/disclosure-day.jpg",
+     "imdbRating": 6.7,
+     "recommendation": "GOOD_WATCH",
+     "genre": "Sci-Fi, Thriller",
+     "ott": [],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "sing-geetham",
+     "title": "Sing Geetham",
+     "tagline": "",
+     "overview": "In an isolated village, young Prathap seeks opportunity but enters a world of deception. Drawn into uncontrollable forces, he's caught between progress and preservation, testing his beliefs and purpose.",
+     "releaseDate": "2026-06-10",
+     "runtimeMinutes": 137,
+     "backdropUrl": "https://images.justwatch.com/backdrop/344754479/s1920/sing-geetham.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/345957498/s592/sing-geetham.jpg",
+     "imdbRating": null,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Drama, Comedy",
+     "ott": [],
+     "audioLanguages": [
+      "Telugu"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "masters-of-the-universe",
+     "title": "Masters of the Universe",
+     "tagline": "",
+     "overview": "A young man on Earth discovers a fabulous secret legacy as the prince of an alien planet, and must recover a magic sword and return home to protect his kingdom.",
+     "releaseDate": "2026-06-05",
+     "runtimeMinutes": 141,
+     "backdropUrl": "https://images.justwatch.com/backdrop/345757619/s1920/masters-of-the-universe-2026.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/345874245/s592/masters-of-the-universe-2026.jpg",
+     "imdbRating": 7.0,
+     "recommendation": "GOOD_WATCH",
+     "genre": "Fantasy, Sci-Fi",
+     "ott": [],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": "~3rd week of Jul 2026",
+     "expectedPlatform": null
+    },
+    {
+     "id": "bandar",
+     "title": "Bandar",
+     "tagline": "",
+     "overview": "TV star Samar's life spirals when his ex Gayatri accuses him of rape after he blocks contact with her. Despite his new relationship with Khushi, he faces arrest and encounters a corrupt justice system.",
+     "releaseDate": "2026-06-05",
+     "runtimeMinutes": 140,
+     "backdropUrl": "https://images.justwatch.com/backdrop/346331888/s1920/monkey-in-a-cage.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/333603580/s592/monkey-in-a-cage.jpg",
+     "imdbRating": null,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Thriller",
+     "ott": [],
+     "audioLanguages": [
+      "Hindi"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "tumbadchi-manjula",
+     "title": "Tumbadchi Manjula",
+     "tagline": "",
+     "overview": "A young woman's arrival throws a peaceful village into chaos as a haunting linked to Keshav's grandmother's death triggers fear, gossip, and comedic pandemonium in this social horror tale of mystery and madness.",
+     "releaseDate": "2026-06-05",
+     "runtimeMinutes": 152,
+     "backdropUrl": "https://images.justwatch.com/backdrop/344199639/s1920/tumbadchi-manjula.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/346675091/s592/tumbadchi-manjula.jpg",
+     "imdbRating": 7.7,
+     "recommendation": "GOOD_WATCH",
+     "genre": "Comedy, Horror",
+     "ott": [],
+     "audioLanguages": [
+      "Hindi"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "parimala-co",
+     "title": "Parimala & Co",
+     "tagline": "",
+     "overview": "A dark comedy centered around a chaotic family whose tangled relationships and unpredictable situations lead to emotionally charged and absurd moments, blending humor with underlying tension and drama.",
+     "releaseDate": "2026-06-05",
+     "runtimeMinutes": 146,
+     "backdropUrl": "https://images.justwatch.com/backdrop/345639428/s1920/parimala-and-co.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/346682169/s592/parimala-and-co.jpg",
+     "imdbRating": 5.8,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Crime, Thriller",
+     "ott": [],
+     "audioLanguages": [
+      "Tamil"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "hai-jawani-toh-ishq-hona-hai",
+     "title": "Hai Jawani Toh Ishq Hona Hai",
+     "tagline": "",
+     "overview": "When differences over family planning end Jass and Bani's marriage, Jass begins a new romance abroad, only to become entangled in unexpected secrets and complicated relationships.",
+     "releaseDate": "2026-06-04",
+     "runtimeMinutes": 136,
+     "backdropUrl": "https://images.justwatch.com/backdrop/344674691/s1920/hai-jawani-toh-ishq-hona-hai.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/331853612/s592/hai-jawani-toh-ishq-hona-hai.jpg",
+     "imdbRating": 5.6,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Romance, Comedy",
+     "ott": [],
+     "audioLanguages": [
+      "Hindi"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": "~3rd week of Jul 2026",
+     "expectedPlatform": null
+    },
+    {
+     "id": "peddi",
+     "title": "Peddi",
+     "tagline": "",
+     "overview": "In 1980s rural Andhra Pradesh, a spirited villager unites his community through sports to defend their pride against a powerful rivals.",
+     "releaseDate": "2026-06-03",
+     "runtimeMinutes": 192,
+     "backdropUrl": "https://images.justwatch.com/backdrop/328257164/s1920/peddi.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/328922401/s592/peddi.jpg",
+     "imdbRating": 5.9,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Drama, Action",
+     "ott": [],
+     "audioLanguages": [
+      "Telugu"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": "~3rd week of Jul 2026",
+     "expectedPlatform": null
+    },
+    {
+     "id": "scary-movie",
+     "title": "Scary Movie",
+     "tagline": "",
+     "overview": "Two friends find themselves caught up in mayhem involving killers, monsters and supernatural creatures once again.",
+     "releaseDate": "2026-06-03",
+     "runtimeMinutes": 96,
+     "backdropUrl": "https://images.justwatch.com/backdrop/342440056/s1920/scary-movie-6.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/320716743/s592/scary-movie-6.jpg",
+     "imdbRating": 5.3,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Comedy, Horror",
+     "ott": [],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "return-of-the-jungle",
+     "title": "Return of the Jungle",
+     "tagline": "",
+     "overview": "Nine year old Mihir and his friends are faced with the daunting task of outwitting the biggest, meanest bully in school, Rahul Malhotra. To help them ride through this impossible journey, they turn to Thatha and his fantastic tales of inspiration from the ancient Jungles of India. Together, they must build a ruthless dinosaur, fight a nerve- racking game of cricket and travel all the way to Rajasthan, to rediscover the power of friendship, compassion and determination.",
+     "releaseDate": "2026-05-29",
+     "runtimeMinutes": 105,
+     "backdropUrl": "https://images.justwatch.com/backdrop/345801382/s1920/return-of-the-jungle.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/319002049/s592/return-of-the-jungle.jpg",
+     "imdbRating": null,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Animation, Comedy",
+     "ott": [],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "chardikala",
+     "title": "Chardikala",
+     "tagline": "",
+     "overview": "The film follows story of Bibi Bimal Kaur a mother and a wife who is falsely implicated in a major incident, leading to her being abandoned by society. She finds refuge in Punjab, where she moves from being a victim to a leader.",
+     "releaseDate": "2026-05-29",
+     "runtimeMinutes": 140,
+     "backdropUrl": "https://images.justwatch.com/backdrop/345767545/s1920/chardikala.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/345564444/s592/chardikala.jpg",
+     "imdbRating": 9.5,
+     "recommendation": "MUST_WATCH",
+     "genre": "Drama, History",
+     "ott": [],
+     "audioLanguages": [
+      "Punjabi"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    },
+    {
+     "id": "backrooms",
+     "title": "Backrooms",
+     "tagline": "",
+     "overview": "A strange doorway appears in the basement of a furniture showroom.",
+     "releaseDate": "2026-05-27",
+     "runtimeMinutes": 111,
+     "backdropUrl": "https://images.justwatch.com/backdrop/344090471/s1920/backrooms.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/344018964/s592/backrooms.jpg",
+     "imdbRating": 7.1,
+     "recommendation": "GOOD_WATCH",
+     "genre": "Horror, Sci-Fi",
+     "ott": [],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": "~2nd week of Jul 2026",
+     "expectedPlatform": null
+    },
+    {
+     "id": "7-dogs",
+     "title": "7 Dogs",
+     "tagline": "",
+     "overview": "Interpol agent Khalid Al-Azzazi joins forces with Ghali Abu Dawood from the 7 Dogs crime syndicate to fight drug trafficking.",
+     "releaseDate": "2026-05-27",
+     "runtimeMinutes": 123,
+     "backdropUrl": "https://images.justwatch.com/backdrop/337941804/s1920/7-dogs.jpg",
+     "posterUrl": "https://images.justwatch.com/poster/344674485/s592/7-dogs.jpg",
+     "imdbRating": 5.5,
+     "recommendation": "ONE_TIME_WATCH",
+     "genre": "Comedy, Action",
+     "ott": [],
+     "audioLanguages": [
+      "English"
+     ],
+     "dubLanguages": [],
+     "subtitleLanguages": [],
+     "audioTech": [
+      "dolby-atmos",
+      "dolby-vision",
+      "uhd-4k"
+     ],
+     "expectedOttDate": null,
+     "expectedPlatform": null
+    }
+   ]
+  }
+ ],
+ "reviews": {}
+}
